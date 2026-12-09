@@ -1,12 +1,12 @@
 # Topic :List
 # 1. Create a list of 5 random numbers and print the list.
-list = [10,20,30,40,50]
-print(list)
+my_list = [10,20,30,40,50]
+print(my_list)
 # 2. Insert 3 new values to the list and print the updated list.
-list.extend([60,70,80])
-print(list)
+my_list.extend([60,70,80])
+print(my_list)
 # 3. Try to use a for loop to print each element in the list.
-for i in list:
+for i in my_list:
     print(i)
 
 # Topic: Dictionary
